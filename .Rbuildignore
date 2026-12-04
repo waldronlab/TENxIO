@@ -3,3 +3,4 @@
 ^\.BBSoptions$
 .*_cache$
 ^\.github$
+^_pkgdown\.yml$
