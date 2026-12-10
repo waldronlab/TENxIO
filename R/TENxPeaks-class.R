@@ -122,7 +122,7 @@ setReplaceMethod("annotation", "SingleCellExperiment",
                 call. = FALSE
             )
         vlist <- structure(
-            list(import(value)), .Names = anno_name
+            list(import(value)), names = anno_name
         )
         if (append)
             vlist <- append(meta[["annotation"]], vlist)

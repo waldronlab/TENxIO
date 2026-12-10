@@ -341,7 +341,7 @@ setMethod("import", "TENxFileList", function(con, format, text, ...) {
 setMethod("metadata", "TENxFileList", function(x, ...) {
     sn <- slotNames(x)
     sn <- setdiff(sn, slotNames("SimpleList"))
-    snl <- structure(sn, .Names = sn)
+    snl <- structure(sn, names = sn)
     metadata <- lapply(snl, getElement, object = x)
     ldata <- lapply(x@listData, function(y) {
         if (inherits(y, "TENxFile")) metadata(y) else basename(y)
