@@ -78,7 +78,7 @@ TENxTSV <-  function(resource, compressed = FALSE, ...) {
 #' @exportMethod metadata
 setMethod("metadata", "TENxTSV", function(x, ...) {
     sn <- slotNames(x)
-    snl <- structure(sn, .Names = sn)
+    snl <- structure(sn, names = sn)
     metadata <- lapply(snl, getElement, object = x)
     metadata[["resource"]] <- basename(metadata[["resource"]])
     list(TENxTSV = metadata)

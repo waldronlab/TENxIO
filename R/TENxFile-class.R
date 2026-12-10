@@ -148,7 +148,7 @@ TENxFile <- function(resource, extension, ...) {
 #' @exportMethod metadata
 setMethod("metadata", "TENxFile", function(x, ...) {
     sn <- slotNames(x)
-    snl <- structure(sn, .Names = sn)
+    snl <- structure(sn, names = sn)
     metadata <- lapply(snl, getElement, object = x)
     metadata[["resource"]] <- basename(metadata[["resource"]])
     list(TENxFile = metadata)
