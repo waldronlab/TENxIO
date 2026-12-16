@@ -156,9 +156,17 @@ In the case that, there is a file without genomic coordinate information, the
 constructor function can take an `NA_character_` input for the `ranges`
 argument.
 
+```{r, h5-url, include = FALSE}
+h5_url <- paste0(
+    "https://cf.10xgenomics.com/samples/cell-arc/2.0.0/",
+    "pbmc_granulocyte_sorted_3k/",
+    "pbmc_granulocyte_sorted_3k_filtered_feature_bc_matrix.h5"
+)
+```
+
 The `TENxH5` constructor function can be used on either version of these H5
-files. In this example, we use a subset of the PBMC granulocyte
-H5 file obtained from the [10X website](https://cf.10xgenomics.com/samples/cell-arc/2.0.0/pbmc_granulocyte_sorted_3k/pbmc_granulocyte_sorted_3k_filtered_feature_bc_matrix.h5).
+files. In this example, we use a subset of the PBMC granulocyte H5 file
+obtained from the [10X website](`r h5_url`).
 
 ```{r, h5ls}
 h5f <- system.file(
