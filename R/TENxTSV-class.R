@@ -61,6 +61,19 @@ setMethod("import", "TENxTSV", function(con, format, text, ...) {
 #'
 #' @return A `TENxTSV` class object
 #'
+#' @examples
+#' fl <- system.file(
+#'     "extdata", "pbmc_granulocyte_sorted_3k_ff_bc_ex_matrix.tar.gz",
+#'     package = "TENxIO", mustWork = TRUE
+#' )
+#' td <- tempfile()
+#' untar(fl, exdir = td)
+#' bc <- list.files(
+#'     td, pattern = "barcodes.tsv.gz", recursive = TRUE, full.names = TRUE
+#' )
+#' tsv <- TENxTSV(bc)
+#' import(tsv)
+#'
 #' @export
 TENxTSV <-  function(resource, compressed = FALSE, ...) {
     dots <- list(...)

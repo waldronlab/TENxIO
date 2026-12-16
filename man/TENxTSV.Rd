@@ -30,6 +30,20 @@ compressed and contain information relevant to 'barcodes' and 'features'.
 Currently, the code only supports files such as \verb{features.tsv.*} and
 \verb{barcodes.tsv.*}.
 }
+\examples{
+fl <- system.file(
+    "extdata", "pbmc_granulocyte_sorted_3k_ff_bc_ex_matrix.tar.gz",
+    package = "TENxIO", mustWork = TRUE
+)
+td <- tempfile()
+untar(fl, exdir = td)
+bc <- list.files(
+    td, pattern = "barcodes.tsv.gz", recursive = TRUE, full.names = TRUE
+)
+tsv <- TENxTSV(bc)
+import(tsv)
+
+}
 \seealso{
 \code{import} in \link[=TENxTSV-class]{TENxTSV}
 }
