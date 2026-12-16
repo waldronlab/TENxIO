@@ -59,6 +59,8 @@ setMethod("import", "TENxTSV", function(con, format, text, ...) {
 #'
 #' @inheritParams TENxMTX
 #'
+#' @return A `TENxTSV` class object
+#'
 #' @export
 TENxTSV <-  function(resource, compressed = FALSE, ...) {
     dots <- list(...)

@@ -14,6 +14,9 @@ FALSE)}
 
 \item{...}{Additional inputs to the low level class generator functions}
 }
+\value{
+A \code{TENxTSV} class object
+}
 \description{
 The constructor function creates an instance of class \code{TENxTSV} whose data
 can be imported with the \code{import} method. The import method works with
